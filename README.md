@@ -41,7 +41,7 @@ EduPrompt AI is an intelligent educational platform that leverages cutting-edge 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/IamAbhinav01/EduPrompt-AI.git
+   git clone https://github.com/ChandaVarshith/EduPromptAI.git
    cd EduPrompt-AI
    ```
 
@@ -166,13 +166,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- 🐛 **Bug Reports**: [Create an issue](https://github.com/IamAbhinav01/EduPrompt-AI/issues)
-- 💡 **Feature Requests**: [Suggest a feature](https://github.com/IamAbhinav01/EduPrompt-AI/issues)
+  
 - 📧 **Contact**: Reach out through GitHub
 
 ## 🌟 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=IamAbhinav01/EduPrompt-AI&type=Date)](https://star-history.com/#IamAbhinav01/EduPrompt-AI&Date)
+
 
 ---
 
