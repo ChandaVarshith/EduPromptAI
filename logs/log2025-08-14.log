@@ -1,0 +1,70 @@
+2025-08-14 22:55:53,992 INFO Generating question for topic DSA with difficulty
+2025-08-14 22:56:01,998 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:02,043 INFO Succcessfully parsed the question
+2025-08-14 22:56:02,043 INFO Generated a Valid MCQ Question
+2025-08-14 22:56:02,043 INFO Generating question for topic DSA with difficulty
+2025-08-14 22:56:02,218 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:02,221 INFO Succcessfully parsed the question
+2025-08-14 22:56:02,221 INFO Generated a Valid MCQ Question
+2025-08-14 22:56:02,230 INFO Generating question for topic DSA with difficulty
+2025-08-14 22:56:02,403 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:02,405 INFO Succcessfully parsed the question
+2025-08-14 22:56:02,405 INFO Generated a Valid MCQ Question
+2025-08-14 22:56:02,405 INFO Generating question for topic DSA with difficulty
+2025-08-14 22:56:02,586 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:02,586 INFO Succcessfully parsed the question
+2025-08-14 22:56:02,586 INFO Generated a Valid MCQ Question
+2025-08-14 22:56:02,586 INFO Generating question for topic DSA with difficulty
+2025-08-14 22:56:02,797 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:02,797 INFO Succcessfully parsed the question
+2025-08-14 22:56:02,797 INFO Generated a Valid MCQ Question
+2025-08-14 22:56:21,856 INFO Generating question for topic DSA with difficulty
+2025-08-14 22:56:22,318 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:22,325 ERROR Failed to generate question for topic DSA with difficulty medium.
+2025-08-14 22:56:22,325 INFO Generating question for topic DSA with difficulty
+2025-08-14 22:56:22,474 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:22,487 ERROR Failed to generate question for topic DSA with difficulty medium.
+2025-08-14 22:56:22,487 INFO Generating question for topic DSA with difficulty
+2025-08-14 22:56:22,679 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:22,679 ERROR Failed to generate question for topic DSA with difficulty medium.
+2025-08-14 22:56:22,679 ERROR failed to generate Fill in Blank question for topic DSA with difficulty medium
+2025-08-14 22:56:40,010 INFO Generating question for topic mcp with difficulty
+2025-08-14 22:56:40,275 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:40,275 INFO Succcessfully parsed the question
+2025-08-14 22:56:40,275 INFO Generated a Valid True/False Question
+2025-08-14 22:56:40,275 INFO Generating question for topic mcp with difficulty
+2025-08-14 22:56:40,493 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:40,493 INFO Succcessfully parsed the question
+2025-08-14 22:56:40,493 INFO Generated a Valid True/False Question
+2025-08-14 22:56:40,493 INFO Generating question for topic mcp with difficulty
+2025-08-14 22:56:40,645 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:40,647 INFO Succcessfully parsed the question
+2025-08-14 22:56:40,647 INFO Generated a Valid True/False Question
+2025-08-14 22:56:40,647 INFO Generating question for topic mcp with difficulty
+2025-08-14 22:56:40,806 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:40,806 INFO Succcessfully parsed the question
+2025-08-14 22:56:40,806 INFO Generated a Valid True/False Question
+2025-08-14 22:56:40,806 INFO Generating question for topic mcp with difficulty
+2025-08-14 22:56:41,118 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:41,120 INFO Succcessfully parsed the question
+2025-08-14 22:56:41,120 INFO Generated a Valid True/False Question
+2025-08-14 22:56:52,031 INFO Generating question for topic python with difficulty
+2025-08-14 22:56:52,394 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:52,394 INFO Succcessfully parsed the question
+2025-08-14 22:56:52,394 INFO Generated a Valid True/False Question
+2025-08-14 22:56:52,394 INFO Generating question for topic python with difficulty
+2025-08-14 22:56:52,705 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:52,705 INFO Succcessfully parsed the question
+2025-08-14 22:56:52,705 INFO Generated a Valid True/False Question
+2025-08-14 22:56:52,705 INFO Generating question for topic python with difficulty
+2025-08-14 22:56:52,906 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:52,909 INFO Succcessfully parsed the question
+2025-08-14 22:56:52,909 INFO Generated a Valid True/False Question
+2025-08-14 22:56:52,909 INFO Generating question for topic python with difficulty
+2025-08-14 22:56:53,070 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:53,072 INFO Succcessfully parsed the question
+2025-08-14 22:56:53,072 INFO Generated a Valid True/False Question
+2025-08-14 22:56:53,072 INFO Generating question for topic python with difficulty
+2025-08-14 22:56:53,243 INFO HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-14 22:56:53,246 INFO Succcessfully parsed the question
+2025-08-14 22:56:53,246 INFO Generated a Valid True/False Question
